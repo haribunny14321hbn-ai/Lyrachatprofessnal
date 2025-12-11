@@ -1,0 +1,5 @@
+{
+  "name": "Lyra Chat",
+  "description": "A world-class, real-time AI companion powered by Gemini 2.5 Flash. Features a stunning responsive UI, code syntax highlighting, and persistent chat history.",
+  "requestFramePermissions": []
+}
